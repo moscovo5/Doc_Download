@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Baixar Livro</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    font-family: "poppins";
+    user-select: none;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',
+     ;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+}
+
+.container{
+    background: rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.1);
+    max-width:400px;
+    text-align:center;
+}
+
+.container .capa{
+font-size: 3em;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+i{
+    color: #fff;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+p{
+    letter-spacing: 2px;
+    font-size:14px;
+    margin-bottom:20px;
+    opacity:0.8;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#00d4ff;
+    color: #fff;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#00aacc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <i class="fa-solid fa-book capa"></i>
+
+    <h1>Nome do Livro</h1>
+
+    <p>
+        Este livro aborda conceitos importantes sobre tecnologia,
+        desenvolvimento e inovação. Ideal para estudantes e profissionais.
+    </p>
+
+    <button onclick="baixar()"><i class="fa-solid fa-download"></i> Baixar Livro</button>
+
+</div>
+
+<script>
+function baixar(){
+    // Coloca aqui o link real do teu livro (PDF)
+    const link = "Senhas das Paginas.pdf";
+
+    const a = document.createElement("a");
+    a.href = link;
+    a.download = "livro.pdf";
+    a.click();
+}
+</script>
+
+</body>
+</html>
